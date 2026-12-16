@@ -134,6 +134,20 @@ Create an editable ecommerce product ad in Canva from your own product image, an
 - Swaps the original photo back in when the product or scene was altered, and repairs layout defects before delivery
 - Returns the Canva edit link with the product-match verdict for each ad
 
+### canva-real-estate-listing-videos
+
+Create a polished Canva walkthrough video for a property listing from photos, floor plans, and a listing link.
+
+**Use when:** You want a listing video, property walkthrough, real estate reel, or home tour video built from real listing assets.
+
+**Capabilities:**
+
+- Uses the floor plan to decide how rooms connect and real photos for how they look
+- Writes copy only from verified listing details
+- Preserves photo layout and proportions, and applies supplied branding
+- Uploads the supplied photos to Canva and creates a new video (prefers H3 Max); edits no existing design
+- Not for static flyers, brochures, or social posts; use `create-design` for those
+
 ### canva-bulk-create
 
 Bulk-create Canva designs from tabular data using a brand template, one design per row.
@@ -347,6 +361,9 @@ Simply reference the skills naturally in your conversations:
 
 # Product ad
 "Make an Instagram ad for this product photo: Trail Runner, $165, Shop now"
+
+# Real estate listing video
+"Make a walkthrough video of this listing from these photos and floor plan"
 
 # Bulk create
 "Bulk create designs from this spreadsheet using my brand template"
